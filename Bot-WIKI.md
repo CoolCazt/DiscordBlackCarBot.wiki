@@ -13,6 +13,8 @@ then put pipx into system PATH
 
 then run `./tool/initEnv.bat`
 
+[poetry tutorial](https://blog.kyomind.tw/python-poetry/)
+
 ## setup token
 
 go discord developer portal get a bot token,
