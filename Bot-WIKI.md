@@ -12,6 +12,7 @@ then put pipx into system PATH
 then run `./tool/initEnv.bat`
 
 [pipx-installation](https://pipx.pypa.io/stable/installation/)
+
 [poetry tutorial](https://blog.kyomind.tw/python-poetry/)
 
 ## setup token
