@@ -17,7 +17,7 @@ then run `./tool/initEnv.bat`
 
 ## setup token
 
-go discord developer portal get a bot token,
+go to discord developer portal get a bot token,
 create `token.txt` under project root folder, paste token into it.
 
 ## run app
