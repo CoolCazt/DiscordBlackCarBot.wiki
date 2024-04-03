@@ -9,6 +9,8 @@ then put pipx into system PATH
 
 `pipx install poetry`
 
+`pipx ensurepath` <- this would add poetry into system path
+
 then run `./tool/initEnv.bat`
 
 [pipx-installation](https://pipx.pypa.io/stable/installation/)
